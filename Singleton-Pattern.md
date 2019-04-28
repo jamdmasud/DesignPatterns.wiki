@@ -10,7 +10,6 @@
     
 ## Advantages of singleton pattern
 * It can be also inherit from other classes.
-* It can be lazy loaded.
 * It has Static Initialization.
 * It can be extended into a factory pattern.
 * It help to It hide dependencies.
